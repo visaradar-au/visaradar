@@ -1,5 +1,84 @@
 [
   {
+    "at": "2026-12-02T03:11:33.867Z",
+    "kind": "eoi-month",
+    "source": "skillselect",
+    "url": "https://api.dynamic.reports.employment.gov.au/anonap/extensions/hSKLS02_SkillSelect_EOI_Data/hSKLS02_SkillSelect_EOI_Data.html",
+    "title": "SkillSelect EOI data for November 2026 is out"
+  },
+  {
+    "at": "2026-12-02T03:11:33.867Z",
+    "kind": "eoi-month",
+    "source": "skillselect",
+    "url": "https://api.dynamic.reports.employment.gov.au/anonap/extensions/hSKLS02_SkillSelect_EOI_Data/hSKLS02_SkillSelect_EOI_Data.html",
+    "state": null,
+    "visa": "189",
+    "title": "Visa 189: EOIs in invited status 15,368 → 11,304, lodged 8,966 → 11,654 (November 2026 month end)"
+  },
+  {
+    "at": "2026-12-02T03:11:33.867Z",
+    "kind": "eoi-month",
+    "source": "skillselect",
+    "url": "https://api.dynamic.reports.employment.gov.au/anonap/extensions/hSKLS02_SkillSelect_EOI_Data/hSKLS02_SkillSelect_EOI_Data.html",
+    "state": "ACT",
+    "visa": "190",
+    "title": "ACT, visa 190: EOIs in invited status 384 → 376, lodged 714 → 738 (November 2026 month end)"
+  },
+  {
+    "at": "2026-12-02T03:11:33.867Z",
+    "kind": "eoi-month",
+    "source": "skillselect",
+    "url": "https://api.dynamic.reports.employment.gov.au/anonap/extensions/hSKLS02_SkillSelect_EOI_Data/hSKLS02_SkillSelect_EOI_Data.html",
+    "state": "NSW",
+    "visa": "190",
+    "title": "NSW, visa 190: EOIs in invited status 1,957 → 1,528, lodged 2,244 → 2,654 (November 2026 month end)"
+  },
+  {
+    "at": "2026-12-02T03:11:33.867Z",
+    "kind": "eoi-month",
+    "source": "skillselect",
+    "url": "https://api.dynamic.reports.employment.gov.au/anonap/extensions/hSKLS02_SkillSelect_EOI_Data/hSKLS02_SkillSelect_EOI_Data.html",
+    "state": "QLD",
+    "visa": "190",
+    "title": "Queensland, visa 190: EOIs in invited status 1,360 → 979, lodged 1,461 → 1,544 (November 2026 month end)"
+  },
+  {
+    "at": "2026-12-02T03:11:33.867Z",
+    "kind": "eoi-month",
+    "source": "skillselect",
+    "url": "https://api.dynamic.reports.employment.gov.au/anonap/extensions/hSKLS02_SkillSelect_EOI_Data/hSKLS02_SkillSelect_EOI_Data.html",
+    "state": "VIC",
+    "visa": "190",
+    "title": "Victoria, visa 190: EOIs in invited status 2,229 → 1,661, lodged 2,656 → 2,851 (November 2026 month end)"
+  },
+  {
+    "at": "2026-12-02T03:11:33.867Z",
+    "kind": "eoi-month",
+    "source": "skillselect",
+    "url": "https://api.dynamic.reports.employment.gov.au/anonap/extensions/hSKLS02_SkillSelect_EOI_Data/hSKLS02_SkillSelect_EOI_Data.html",
+    "state": "WA",
+    "visa": "190",
+    "title": "WA, visa 190: EOIs in invited status 1,928 → 1,629, lodged 2,256 → 2,335 (November 2026 month end)"
+  },
+  {
+    "at": "2026-12-02T03:11:33.867Z",
+    "kind": "eoi-month",
+    "source": "skillselect",
+    "url": "https://api.dynamic.reports.employment.gov.au/anonap/extensions/hSKLS02_SkillSelect_EOI_Data/hSKLS02_SkillSelect_EOI_Data.html",
+    "state": "NT",
+    "visa": "491",
+    "title": "NT, visa 491: EOIs in invited status 316 → 198, lodged 1,484 → 1,563 (November 2026 month end)"
+  },
+  {
+    "at": "2026-12-02T03:11:33.867Z",
+    "kind": "eoi-month",
+    "source": "skillselect",
+    "url": "https://api.dynamic.reports.employment.gov.au/anonap/extensions/hSKLS02_SkillSelect_EOI_Data/hSKLS02_SkillSelect_EOI_Data.html",
+    "state": "VIC",
+    "visa": "491",
+    "title": "Victoria, visa 491: EOIs in invited status 793 → 633, lodged 1,204 → 1,232 (November 2026 month end)"
+  },
+  {
     "at": "2026-11-27T18:26:23.514Z",
     "kind": "news",
     "source": "legislation",
