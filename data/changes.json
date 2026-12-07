@@ -1,5 +1,19 @@
 [
   {
+    "at": "2026-12-07T07:51:12.252Z",
+    "kind": "dataset",
+    "source": "datagov",
+    "title": "Temporary visa holders in Australia: updated 2026-12-07",
+    "url": "https://data.gov.au/data/dataset/temporary-entrants-visa-holders"
+  },
+  {
+    "at": "2026-12-07T07:50:50.681Z",
+    "kind": "round",
+    "source": "wa",
+    "title": "WA State Nominated Migration Program invitations, December 2026: 2470 invitations",
+    "url": "https://migration.wa.gov.au/our-services-support/state-nominated-migration-program"
+  },
+  {
     "at": "2026-12-04T09:59:17.062Z",
     "kind": "news",
     "source": "wa",

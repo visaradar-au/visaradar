@@ -2,8 +2,40 @@
   "source": "Department of Home Affairs datasets on data.gov.au",
   "sourceUrl": "https://data.gov.au/data/organization/immi",
   "apiUrl": "https://data.gov.au/data/api/3/action/package_search?fq=organization:immi&sort=metadata_modified%20desc&rows=100",
-  "lastModified": "2026-11-26T22:39:47.635425Z",
+  "lastModified": "2026-12-07T03:50:40.656517Z",
   "datasets": [
+    {
+      "name": "temporary-entrants-visa-holders",
+      "title": "Temporary visa holders in Australia",
+      "summary": "This report of temporary entrants in Australia, also known as stock data, provide a quarterly snapshot of all temporary entrants and New Zealand citizens present in Australia at a particular date.",
+      "metadataModified": "2026-12-07T03:50:40.656517Z",
+      "licence": {
+        "id": "cc-by-2.5",
+        "title": "Creative Commons Attribution 2.5 Australia",
+        "url": "http://creativecommons.org/licenses/by/2.5/au/"
+      },
+      "url": "https://data.gov.au/data/dataset/temporary-entrants-visa-holders",
+      "resources": [
+        {
+          "name": "BP0019 Number of Temporary visa holders in Australia at 2026-10-31",
+          "format": "XLSX",
+          "lastModified": "2026-12-07T03:49:38.600019Z",
+          "url": "https://data.gov.au/data/dataset/ab245863-4dea-4661-a334-71ee15937130/resource/5d7155e4-7715-464f-8870-842d510cefab/download/bp0019l-number-of-temporary-visa-holders-in-australia-at-2026-10-31-v100.xlsx"
+        },
+        {
+          "name": "Pivot Table User Guide",
+          "format": "PDF",
+          "lastModified": "2025-07-03T06:40:35.040095Z",
+          "url": "https://data.gov.au/data/dataset/ab245863-4dea-4661-a334-71ee15937130/resource/709d9b7f-b312-49e3-b97c-33d67d51a60b/download/pivot-table-user-guide-v400.pdf"
+        },
+        {
+          "name": "Temporary visa holders in Australia Resources",
+          "format": "CSV",
+          "lastModified": "2025-07-03T06:40:16.800639Z",
+          "url": "https://data.gov.au/data/dataset/ab245863-4dea-4661-a334-71ee15937130/resource/3d29b7a6-6364-4152-8e3e-0986c555e056/download/temporary-visa-holders-in-australia-resources.csv"
+        }
+      ]
+    },
     {
       "name": "overseas-arrivals-and-departures",
       "title": "Overseas Arrivals and Departures",
@@ -431,38 +463,6 @@
           "format": "CSV",
           "lastModified": "2025-07-03T06:48:28.275420Z",
           "url": "https://data.gov.au/data/dataset/602f74a0-a588-4dea-ae28-0fe123cbb182/resource/61d25de6-e7c5-4fce-a955-a425e534e66e/download/working-holiday-maker-visa-program-resources.csv"
-        }
-      ]
-    },
-    {
-      "name": "temporary-entrants-visa-holders",
-      "title": "Temporary visa holders in Australia",
-      "summary": "This report of temporary entrants in Australia, also known as stock data, provide a quarterly snapshot of all temporary entrants and New Zealand citizens present in Australia at a particular date.",
-      "metadataModified": "2026-10-20T23:29:45.492577Z",
-      "licence": {
-        "id": "cc-by-2.5",
-        "title": "Creative Commons Attribution 2.5 Australia",
-        "url": "http://creativecommons.org/licenses/by/2.5/au/"
-      },
-      "url": "https://data.gov.au/data/dataset/temporary-entrants-visa-holders",
-      "resources": [
-        {
-          "name": "BP0019 Number of Temporary visa holders in Australia at 2026-09-30",
-          "format": "XLSX",
-          "lastModified": "2026-10-20T23:29:45.336063Z",
-          "url": "https://data.gov.au/data/dataset/ab245863-4dea-4661-a334-71ee15937130/resource/5d7155e4-7715-464f-8870-842d510cefab/download/bp0019l-number-of-temporary-visa-holders-in-australia-at-2026-09-30-v100.xlsx"
-        },
-        {
-          "name": "Pivot Table User Guide",
-          "format": "PDF",
-          "lastModified": "2025-07-03T06:40:35.040095Z",
-          "url": "https://data.gov.au/data/dataset/ab245863-4dea-4661-a334-71ee15937130/resource/709d9b7f-b312-49e3-b97c-33d67d51a60b/download/pivot-table-user-guide-v400.pdf"
-        },
-        {
-          "name": "Temporary visa holders in Australia Resources",
-          "format": "CSV",
-          "lastModified": "2025-07-03T06:40:16.800639Z",
-          "url": "https://data.gov.au/data/dataset/ab245863-4dea-4661-a334-71ee15937130/resource/3d29b7a6-6364-4152-8e3e-0986c555e056/download/temporary-visa-holders-in-australia-resources.csv"
         }
       ]
     },

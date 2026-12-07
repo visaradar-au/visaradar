@@ -284,12 +284,12 @@
       "asAt": null
     },
     "invitedSoFar": {
-      "n": 4505,
+      "n": 6975,
       "byVisa": {
-        "190": 3294,
-        "491": 1211
+        "190": 5364,
+        "491": 1611
       },
-      "period": "2026-27 to date (2026-09 to 2026-11)",
+      "period": "2026-27 to date (2026-09 to 2026-12)",
       "source": "Migration WA",
       "sourceUrl": "https://migration.wa.gov.au/our-services-support/state-nominated-migration-program",
       "asAt": "2026-12-07"
