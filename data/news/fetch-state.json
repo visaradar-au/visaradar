@@ -3,7 +3,7 @@
     "url": "https://immi.homeaffairs.gov.au/news-media/archive",
     "lastOk": null,
     "lastError": "https://immi.homeaffairs.gov.au/news-media/archive: HTTP 403",
-    "lastErrorAt": "2026-12-04T09:59:17.062Z",
+    "lastErrorAt": "2026-12-07T07:55:25.476Z",
     "lastStatus": 403,
     "etag": null,
     "lastModified": null,
@@ -21,7 +21,7 @@
     "url": "https://migration.qld.gov.au/news",
     "lastOk": "2026-11-20T11:25:37.574Z",
     "lastError": "https://migration.qld.gov.au/news: HTTP 429",
-    "lastErrorAt": "2026-12-04T09:59:17.062Z",
+    "lastErrorAt": "2026-12-07T07:55:25.476Z",
     "lastStatus": 429,
     "etag": null,
     "lastModified": null,
@@ -37,36 +37,36 @@
   },
   "nsw": {
     "url": "https://www.nsw.gov.au/visas-and-migration/news-and-updates",
-    "lastOk": "2026-12-04T09:59:17.062Z",
+    "lastOk": "2026-12-07T07:55:25.476Z",
     "lastError": null,
     "lastErrorAt": null,
     "lastStatus": 200,
-    "etag": "W/\"1796342101\"",
-    "lastModified": "Thu, 03 Dec 2026 23:55:01 GMT",
+    "etag": "W/\"1796627398\"",
+    "lastModified": "Mon, 07 Dec 2026 07:09:58 GMT",
     "itemCount": 6,
     "urls": {
       "https://www.nsw.gov.au/visas-and-migration/news-and-updates": {
         "lastStatus": 200,
-        "etag": "W/\"1796342101\"",
-        "lastModified": "Thu, 03 Dec 2026 23:55:01 GMT",
+        "etag": "W/\"1796627398\"",
+        "lastModified": "Mon, 07 Dec 2026 07:09:58 GMT",
         "lastError": null
       },
       "https://www.nsw.gov.au/visas-and-migration/skilled-visas/skilled-nominated-visa-subclass-190": {
         "lastStatus": 200,
-        "etag": "W/\"1796318573\"",
-        "lastModified": "Thu, 03 Dec 2026 17:22:53 GMT",
+        "etag": "W/\"1796552878\"",
+        "lastModified": "Sun, 06 Dec 2026 10:27:58 GMT",
         "lastError": null
       },
       "https://www.nsw.gov.au/visas-and-migration/skilled-visas/skilled-work-regional-visa-subclass-491": {
         "lastStatus": 200,
-        "etag": "W/\"1796298396\"",
-        "lastModified": "Thu, 03 Dec 2026 11:46:36 GMT",
+        "etag": "W/\"1796565404\"",
+        "lastModified": "Sun, 06 Dec 2026 13:56:44 GMT",
         "lastError": null
       },
       "https://www.nsw.gov.au/visas-and-migration/skilled-visas/nsw-skills-lists": {
         "lastStatus": 200,
-        "etag": "W/\"1796296490\"",
-        "lastModified": "Thu, 03 Dec 2026 11:14:50 GMT",
+        "etag": "W/\"1796581076\"",
+        "lastModified": "Sun, 06 Dec 2026 18:17:56 GMT",
         "lastError": null
       }
     }
@@ -75,7 +75,7 @@
     "url": "https://liveinmelbourne.vic.gov.au/news-events/news",
     "lastOk": null,
     "lastError": "https://liveinmelbourne.vic.gov.au/news-events/news: HTTP 403",
-    "lastErrorAt": "2026-12-04T09:59:17.062Z",
+    "lastErrorAt": "2026-12-07T07:55:25.476Z",
     "lastStatus": 403,
     "etag": null,
     "lastModified": null,
@@ -91,36 +91,36 @@
   },
   "sa": {
     "url": "https://migration.sa.gov.au/news",
-    "lastOk": "2026-12-04T09:59:17.062Z",
+    "lastOk": "2026-12-07T07:55:25.476Z",
     "lastError": null,
     "lastErrorAt": null,
     "lastStatus": 200,
     "etag": "\"6b066b17-382ea\"",
-    "lastModified": "Thu, 03 Dec 2026 03:00:39 GMT",
-    "itemCount": 19,
+    "lastModified": "Mon, 07 Dec 2026 05:37:42 GMT",
+    "itemCount": 20,
     "urls": {
       "https://migration.sa.gov.au/news": {
         "lastStatus": 200,
         "etag": null,
-        "lastModified": "Thu, 03 Dec 2026 03:00:39 GMT",
+        "lastModified": "Mon, 07 Dec 2026 05:37:42 GMT",
         "lastError": null
       }
     }
   },
   "wa": {
     "url": "https://migration.wa.gov.au/news",
-    "lastOk": "2026-12-04T09:59:17.062Z",
+    "lastOk": "2026-12-07T07:55:25.476Z",
     "lastError": null,
     "lastErrorAt": null,
     "lastStatus": 200,
-    "etag": "W/\"1796371762\"",
-    "lastModified": "Fri, 04 Dec 2026 08:09:22 GMT",
+    "etag": "W/\"1796627222\"",
+    "lastModified": "Mon, 07 Dec 2026 07:07:02 GMT",
     "itemCount": 12,
     "urls": {
       "https://migration.wa.gov.au/news": {
         "lastStatus": 200,
-        "etag": "W/\"1796371762\"",
-        "lastModified": "Fri, 04 Dec 2026 08:09:22 GMT",
+        "etag": "W/\"1796627222\"",
+        "lastModified": "Mon, 07 Dec 2026 07:07:02 GMT",
         "lastError": null
       }
     }
@@ -129,7 +129,7 @@
     "url": "https://www.migration.tas.gov.au/news",
     "lastOk": null,
     "lastError": "https://www.migration.tas.gov.au/news: HTTP 403",
-    "lastErrorAt": "2026-12-04T09:59:17.062Z",
+    "lastErrorAt": "2026-12-07T07:55:25.476Z",
     "lastStatus": 403,
     "etag": null,
     "lastModified": null,
@@ -147,7 +147,7 @@
     "url": "https://www.act.gov.au/migration",
     "lastOk": "2026-11-07T10:40:51.021Z",
     "lastError": "https://www.act.gov.au/migration: HTTP 403; https://www.act.gov.au/migration/resources/canberra-matrix-invitation-round: HTTP 403",
-    "lastErrorAt": "2026-12-04T09:59:17.062Z",
+    "lastErrorAt": "2026-12-07T07:55:25.476Z",
     "lastStatus": 403,
     "etag": null,
     "lastModified": null,
@@ -171,7 +171,7 @@
     "url": "https://theterritory.com.au/",
     "lastOk": null,
     "lastError": "https://theterritory.com.au/: HTTP 403",
-    "lastErrorAt": "2026-12-04T09:59:17.062Z",
+    "lastErrorAt": "2026-12-07T07:55:25.476Z",
     "lastStatus": 403,
     "etag": null,
     "lastModified": null,
@@ -187,7 +187,7 @@
   },
   "legislation": {
     "url": "https://api.prod.legislation.gov.au/v1/titles?$filter=startswith(name,%27Migration%27)&$orderby=asMadeRegisteredAt%20desc&$top=20&$select=id,name,collection,asMadeRegisteredAt",
-    "lastOk": "2026-12-04T09:59:17.062Z",
+    "lastOk": "2026-12-07T07:55:25.476Z",
     "lastError": null,
     "lastErrorAt": null,
     "lastStatus": 200,
@@ -205,18 +205,18 @@
   },
   "pm": {
     "url": "https://www.pm.gov.au/rss.xml",
-    "lastOk": "2026-12-04T09:59:17.062Z",
+    "lastOk": "2026-12-07T07:55:25.476Z",
     "lastError": null,
     "lastErrorAt": null,
     "lastStatus": 200,
-    "etag": "\"1796367237\"",
-    "lastModified": "Fri, 04 Dec 2026 06:53:57 GMT",
+    "etag": "\"1796620619\"",
+    "lastModified": "Mon, 07 Dec 2026 05:16:59 GMT",
     "itemCount": 1,
     "urls": {
       "https://www.pm.gov.au/rss.xml": {
         "lastStatus": 200,
-        "etag": "\"1796367237\"",
-        "lastModified": "Fri, 04 Dec 2026 06:53:57 GMT",
+        "etag": "\"1796620619\"",
+        "lastModified": "Mon, 07 Dec 2026 05:16:59 GMT",
         "lastError": null
       }
     }
