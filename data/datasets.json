@@ -2,13 +2,13 @@
   "source": "Department of Home Affairs datasets on data.gov.au",
   "sourceUrl": "https://data.gov.au/data/organization/immi",
   "apiUrl": "https://data.gov.au/data/api/3/action/package_search?fq=organization:immi&sort=metadata_modified%20desc&rows=100",
-  "lastModified": "2026-12-07T03:50:40.656517Z",
+  "lastModified": "2026-12-22T21:38:42.547644Z",
   "datasets": [
     {
       "name": "temporary-entrants-visa-holders",
       "title": "Temporary visa holders in Australia",
       "summary": "This report of temporary entrants in Australia, also known as stock data, provide a quarterly snapshot of all temporary entrants and New Zealand citizens present in Australia at a particular date.",
-      "metadataModified": "2026-12-07T03:50:40.656517Z",
+      "metadataModified": "2026-12-22T21:38:42.547644Z",
       "licence": {
         "id": "cc-by-2.5",
         "title": "Creative Commons Attribution 2.5 Australia",
@@ -17,10 +17,10 @@
       "url": "https://data.gov.au/data/dataset/temporary-entrants-visa-holders",
       "resources": [
         {
-          "name": "BP0019 Number of Temporary visa holders in Australia at 2026-10-31",
+          "name": "BP0019 Number of Temporary visa holders in Australia at 2026-11-30",
           "format": "XLSX",
-          "lastModified": "2026-12-07T03:49:38.600019Z",
-          "url": "https://data.gov.au/data/dataset/ab245863-4dea-4661-a334-71ee15937130/resource/5d7155e4-7715-464f-8870-842d510cefab/download/bp0019l-number-of-temporary-visa-holders-in-australia-at-2026-10-31-v100.xlsx"
+          "lastModified": "2026-12-22T21:38:42.195827Z",
+          "url": "https://data.gov.au/data/dataset/ab245863-4dea-4661-a334-71ee15937130/resource/5d7155e4-7715-464f-8870-842d510cefab/download/bp0019l-number-of-temporary-visa-holders-in-australia-at-2026-11-30-v100.xlsx"
         },
         {
           "name": "Pivot Table User Guide",
@@ -37,10 +37,92 @@
       ]
     },
     {
+      "name": "temporary-graduate-visas",
+      "title": "Temporary Graduate visa program",
+      "summary": "The Temporary Graduate visas lodged and granted reports are based on lodgement and grant data recorded for visa subclass 485 in the current financial year and previous financial years.",
+      "metadataModified": "2026-12-22T21:33:49.863460Z",
+      "licence": {
+        "id": "cc-by-2.5",
+        "title": "Creative Commons Attribution 2.5 Australia",
+        "url": "http://creativecommons.org/licenses/by/2.5/au/"
+      },
+      "url": "https://data.gov.au/data/dataset/temporary-graduate-visas",
+      "resources": [
+        {
+          "name": "BP0016 Temporary Graduate visas lodged report at 2026-11-30",
+          "format": "XLSX",
+          "lastModified": "2026-12-22T21:32:29.982752Z",
+          "url": "https://data.gov.au/data/dataset/c957d829-4f9b-4213-a0c2-8cbeb9a03ffb/resource/78b65fc4-5508-4279-94a8-ee0f723694ba/download/bp0016l-temporary-graduate-visas-lodged-report-locked-at-2026-11-30.xlsx"
+        },
+        {
+          "name": "BP0016 Temporary Graduate visas granted report at 2026-11-30",
+          "format": "XLSX",
+          "lastModified": "2026-12-22T21:33:49.720336Z",
+          "url": "https://data.gov.au/data/dataset/c957d829-4f9b-4213-a0c2-8cbeb9a03ffb/resource/2f94d6b1-fd05-4a1e-b260-b58238677b28/download/bp0016l-temporary-graduate-visa-granted-report-locked-at-2026-11-30.xlsx"
+        },
+        {
+          "name": "Pivot table user guide",
+          "format": "PDF",
+          "lastModified": "2025-07-03T06:42:08.826909Z",
+          "url": "https://data.gov.au/data/dataset/c957d829-4f9b-4213-a0c2-8cbeb9a03ffb/resource/77e9eba2-6622-49bf-a0ee-9ceca677597f/download/pivot-table-user-guide-v400.pdf"
+        },
+        {
+          "name": "Temporary Graduate visa program Resources",
+          "format": "CSV",
+          "lastModified": "2025-07-03T06:41:51.017913Z",
+          "url": "https://data.gov.au/data/dataset/c957d829-4f9b-4213-a0c2-8cbeb9a03ffb/resource/3e726222-5869-4682-b052-9617593c7da6/download/temporary-graduate-visa-program.csv"
+        }
+      ]
+    },
+    {
+      "name": "student-visas",
+      "title": "Student visa program",
+      "summary": "The Student visas lodged, granted and grant rate reports are based on lodgement and grant data recorded for visa subclass 500 and subclass 570 to 576 in the current financial year and previous…",
+      "metadataModified": "2026-12-22T21:24:26.636071Z",
+      "licence": {
+        "id": "cc-by-2.5",
+        "title": "Creative Commons Attribution 2.5 Australia",
+        "url": "http://creativecommons.org/licenses/by/2.5/au/"
+      },
+      "url": "https://data.gov.au/data/dataset/student-visas",
+      "resources": [
+        {
+          "name": "BP0015 Student visas lodged report at 2026-11-30",
+          "format": "XLSX",
+          "lastModified": "2026-12-22T21:18:52.707995Z",
+          "url": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/ef31b2b4-a894-484b-99bc-e35d62ace777/download/bp0015l-student-visas-lodged-report-locked-at-2026-11-30-v100.xlsx"
+        },
+        {
+          "name": "BP0015 Student visas granted report at 2026-11-30",
+          "format": "XLSX",
+          "lastModified": "2026-12-22T21:22:07.325204Z",
+          "url": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/dfc7a893-0523-4b8e-bc5a-829e35bec90f/download/bp0015l-student-visas-granted-report-locked-at-2026-11-30-v100.xlsx"
+        },
+        {
+          "name": "BP0015 Student visa grant rates at 2026-11-30",
+          "format": "XLSX",
+          "lastModified": "2026-12-22T21:24:26.492784Z",
+          "url": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-11-30-v100.xlsx"
+        },
+        {
+          "name": "Pivot table user guide",
+          "format": "PDF",
+          "lastModified": "2025-07-03T06:43:32.304716Z",
+          "url": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/39e7d9ba-ba9d-47e2-9d8f-3708444506a1/download/pivot-table-user-guide-v400.pdf"
+        },
+        {
+          "name": "Student visa program Resources",
+          "format": "CSV",
+          "lastModified": "2025-07-03T06:43:18.566661Z",
+          "url": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/4c157925-d84f-4c9d-a95b-da8ce2580bc1/download/student-visa-program-resources.csv"
+        }
+      ]
+    },
+    {
       "name": "overseas-arrivals-and-departures",
       "title": "Overseas Arrivals and Departures",
       "summary": "Please Note: As announced by the Minister for Immigration and Border Protection on 25 June 2017, the Department of Immigration and Border Protection (DIBP) retired the paper-based Outgoing Passenger…",
-      "metadataModified": "2026-11-26T22:39:47.635425Z",
+      "metadataModified": "2026-12-22T21:10:20.707786Z",
       "licence": {
         "id": "cc-by",
         "title": "Creative Commons Attribution 3.0 Australia",
@@ -49,10 +131,10 @@
       "url": "https://data.gov.au/data/dataset/overseas-arrivals-and-departures",
       "resources": [
         {
-          "name": "BP0022 Overseas Arrivals and Departures (locked) 2026-27 (to 30 September 2026)",
+          "name": "BP0022 Overseas Arrivals and Departures (locked) 2026-27 (to 31 October 2026)",
           "format": "XLSX",
-          "lastModified": "2026-11-26T22:39:47.438649Z",
-          "url": "https://data.gov.au/data/dataset/5a0ab398-c897-4ae3-986d-f94452a165d7/resource/a652e7b2-bdc5-43ec-88e9-4772595b5980/download/bp0022-overseas-arrivals-and-departures-locked-2025-26-to-september-2026.xlsx"
+          "lastModified": "2026-12-22T21:10:20.379390Z",
+          "url": "https://data.gov.au/data/dataset/5a0ab398-c897-4ae3-986d-f94452a165d7/resource/a652e7b2-bdc5-43ec-88e9-4772595b5980/download/bp0022-overseas-arrivals-and-departures-locked-2026-27-to-october-2026.xlsx"
         },
         {
           "name": "BP0022 Overseas Arrivals and Departures (OAD) pivot table 2025-26",
@@ -203,88 +285,6 @@
           "format": "CSV",
           "lastModified": "2025-07-03T06:38:33.811855Z",
           "url": "https://data.gov.au/data/dataset/5a0ab398-c897-4ae3-986d-f94452a165d7/resource/9ed87eb5-02b7-4f4b-bfc3-ab53fd21e362/download/overseas-arrivals-and-departures-resources.csv"
-        }
-      ]
-    },
-    {
-      "name": "student-visas",
-      "title": "Student visa program",
-      "summary": "The Student visas lodged, granted and grant rate reports are based on lodgement and grant data recorded for visa subclass 500 and subclass 570 to 576 in the current financial year and previous…",
-      "metadataModified": "2026-11-26T22:34:45.272432Z",
-      "licence": {
-        "id": "cc-by-2.5",
-        "title": "Creative Commons Attribution 2.5 Australia",
-        "url": "http://creativecommons.org/licenses/by/2.5/au/"
-      },
-      "url": "https://data.gov.au/data/dataset/student-visas",
-      "resources": [
-        {
-          "name": "BP0015 Student visas lodged report at 2026-10-31",
-          "format": "XLSX",
-          "lastModified": "2026-11-26T22:32:38.611177Z",
-          "url": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/ef31b2b4-a894-484b-99bc-e35d62ace777/download/bp0015l-student-visas-lodged-report-locked-at-2026-10-31-v100.xlsx"
-        },
-        {
-          "name": "BP0015 Student visas granted report at 2026-10-31",
-          "format": "XLSX",
-          "lastModified": "2026-11-26T22:33:56.199876Z",
-          "url": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/dfc7a893-0523-4b8e-bc5a-829e35bec90f/download/bp0015l-student-visas-granted-report-locked-at-2026-10-31-v100.xlsx"
-        },
-        {
-          "name": "BP0015 Student visa grant rates at 2026-10-31",
-          "format": "XLSX",
-          "lastModified": "2026-11-26T22:34:45.154841Z",
-          "url": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/b4775919-d0f5-4beb-8901-6384342774c6/download/bp0015l-student-visa-grant-rates-locked-at-2026-10-31-v100.xlsx"
-        },
-        {
-          "name": "Pivot table user guide",
-          "format": "PDF",
-          "lastModified": "2025-07-03T06:43:32.304716Z",
-          "url": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/39e7d9ba-ba9d-47e2-9d8f-3708444506a1/download/pivot-table-user-guide-v400.pdf"
-        },
-        {
-          "name": "Student visa program Resources",
-          "format": "CSV",
-          "lastModified": "2025-07-03T06:43:18.566661Z",
-          "url": "https://data.gov.au/data/dataset/324aa4f7-46bb-4d56-bc2d-772333a2317e/resource/4c157925-d84f-4c9d-a95b-da8ce2580bc1/download/student-visa-program-resources.csv"
-        }
-      ]
-    },
-    {
-      "name": "temporary-graduate-visas",
-      "title": "Temporary Graduate visa program",
-      "summary": "The Temporary Graduate visas lodged and granted reports are based on lodgement and grant data recorded for visa subclass 485 in the current financial year and previous financial years.",
-      "metadataModified": "2026-11-26T22:31:10.218541Z",
-      "licence": {
-        "id": "cc-by-2.5",
-        "title": "Creative Commons Attribution 2.5 Australia",
-        "url": "http://creativecommons.org/licenses/by/2.5/au/"
-      },
-      "url": "https://data.gov.au/data/dataset/temporary-graduate-visas",
-      "resources": [
-        {
-          "name": "BP0016 Temporary Graduate visas lodged report at 2026-10-31",
-          "format": "XLSX",
-          "lastModified": "2026-11-26T22:30:19.398372Z",
-          "url": "https://data.gov.au/data/dataset/c957d829-4f9b-4213-a0c2-8cbeb9a03ffb/resource/78b65fc4-5508-4279-94a8-ee0f723694ba/download/bp0016l-temporary-graduate-visas-lodged-report-locked-at-2026-10-31.xlsx"
-        },
-        {
-          "name": "BP0016 Temporary Graduate visas granted report at 2026-10-31",
-          "format": "XLSX",
-          "lastModified": "2026-11-26T22:31:10.084760Z",
-          "url": "https://data.gov.au/data/dataset/c957d829-4f9b-4213-a0c2-8cbeb9a03ffb/resource/2f94d6b1-fd05-4a1e-b260-b58238677b28/download/bp0016l-temporary-graduate-visa-granted-report-locked-at-2026-10-31.xlsx"
-        },
-        {
-          "name": "Pivot table user guide",
-          "format": "PDF",
-          "lastModified": "2025-07-03T06:42:08.826909Z",
-          "url": "https://data.gov.au/data/dataset/c957d829-4f9b-4213-a0c2-8cbeb9a03ffb/resource/77e9eba2-6622-49bf-a0ee-9ceca677597f/download/pivot-table-user-guide-v400.pdf"
-        },
-        {
-          "name": "Temporary Graduate visa program Resources",
-          "format": "CSV",
-          "lastModified": "2025-07-03T06:41:51.017913Z",
-          "url": "https://data.gov.au/data/dataset/c957d829-4f9b-4213-a0c2-8cbeb9a03ffb/resource/3e726222-5869-4682-b052-9617593c7da6/download/temporary-graduate-visa-program.csv"
         }
       ]
     },

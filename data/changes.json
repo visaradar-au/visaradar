@@ -1,5 +1,33 @@
 [
   {
+    "at": "2026-12-23T00:22:00.375Z",
+    "kind": "dataset",
+    "source": "datagov",
+    "title": "Temporary visa holders in Australia: updated 2026-12-23",
+    "url": "https://data.gov.au/data/dataset/temporary-entrants-visa-holders"
+  },
+  {
+    "at": "2026-12-23T00:22:00.375Z",
+    "kind": "dataset",
+    "source": "datagov",
+    "title": "Temporary Graduate visa program: updated 2026-12-23",
+    "url": "https://data.gov.au/data/dataset/temporary-graduate-visas"
+  },
+  {
+    "at": "2026-12-23T00:22:00.375Z",
+    "kind": "dataset",
+    "source": "datagov",
+    "title": "Student visa program: updated 2026-12-23",
+    "url": "https://data.gov.au/data/dataset/student-visas"
+  },
+  {
+    "at": "2026-12-23T00:22:00.375Z",
+    "kind": "dataset",
+    "source": "datagov",
+    "title": "Overseas Arrivals and Departures: updated 2026-12-23",
+    "url": "https://data.gov.au/data/dataset/overseas-arrivals-and-departures"
+  },
+  {
     "at": "2026-12-21T02:37:37.277Z",
     "kind": "news",
     "source": "sa",
